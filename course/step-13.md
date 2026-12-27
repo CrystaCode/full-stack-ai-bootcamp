@@ -4,7 +4,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
 
 ## Outcomes
 
-- Deliver a coherent portfolio application rather than a collection of disconnected exercises.
+- Deliver your own project as one coherent application rather than a collection of disconnected exercises.
 - Demonstrate source-grounded research, verified AI outputs, human review, and non-AI fallbacks.
 - Defend the product architecture and show automated and operational evidence.
 - Communicate results, limitations, corrections, and future work to a technical audience.
@@ -22,7 +22,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
 
 ### Task 1: Complete the Capstone Release
 
-**Goal:** Produce a stable, reviewable release of the integrated portfolio application.
+**Goal:** Produce a stable, reviewable release of your own integrated project.
 
 **Deliverable:** Versioned source code, release notes, deployment instructions, architecture documentation, database setup, automated checks, and a known-limitations list.
 

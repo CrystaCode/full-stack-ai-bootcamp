@@ -1,6 +1,6 @@
 # Step 01: Foundations
 
-Establish a shared understanding of generative AI while creating the first backend and frontend artifacts for the portfolio application.
+Establish a shared understanding of generative AI while creating the first backend and frontend artifacts for your own project. Your own project is one application that you choose and build step by step throughout the bootcamp; it is not a personal portfolio or résumé website.
 
 ## Outcomes
 
@@ -49,7 +49,7 @@ Establish a shared understanding of generative AI while creating the first backe
 - [ ] Unsupported or invented details are identified as possible hallucinations and are corrected or rejected.
 - [ ] Each check records who owns the final decision and whether the model output is used, corrected, or rejected.
 
-### Task 2: Start the Portfolio Application
+### Task 2: Start Your Own Project
 
 **Goal:** Create the first vertical slice of the product.
 
@@ -71,7 +71,7 @@ Establish a shared understanding of generative AI while creating the first backe
 
 ## Submission
 
-- Link to the portfolio repository and the commit for this step.
+- Link to the project repository and the commit for this step.
 - `docs/ai-foundations.md`.
 - Screenshot or response capture for the information endpoint and HTML page.
 - Short note describing the chosen product domain.

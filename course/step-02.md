@@ -56,7 +56,7 @@ Apply deliberate prompting and source verification while learning how requests m
 
 ### Task 2: Add a Styled Minimal API Slice
 
-**Goal:** Introduce request processing, JSON behavior, and visual styling in the portfolio application.
+**Goal:** Introduce request processing, JSON behavior, and visual styling in your own project.
 
 **Deliverable:** Custom request-logging middleware with a predicted-versus-observed trace, in-memory Minimal API endpoints for one product resource, and a styled product page.
 

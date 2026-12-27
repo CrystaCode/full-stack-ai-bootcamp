@@ -13,10 +13,10 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 ### General AI
 
-1. [ ] Use Gemini text, file, image, model-selection, temporary-chat, Canvas, Guided Learning, and Deep Research features, then record which feature fits each learning or productivity goal ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs))
-2. [ ] Conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check, then compare it with direct-answer chat using the same learning goal and criteria ([Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
-3. [ ] Build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material ([Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), [Product Guide](https://support.google.com/gemininotebook/answer/16164461?hl=en))
-4. [ ] Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs), [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research), [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+1. [ ] Watch [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw). Afterwards, explore the text, file, image, model-selection, temporary-chat, canvas or workspace, Study Mode, and deep-research features available in the AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports.
+2. [ ] Watch [Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), then read the [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode) and [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices). Afterwards, conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check. Then compare it with direct-answer chat using the same learning goal and criteria.
+3. [ ] Watch [Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), then read the [Product Guide](https://support.google.com/gemininotebook/answer/16164461?hl=en). Afterwards, build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material.
+4. [ ] Watch [Gemini Deep Research](https://youtu.be/-_FizlRlfYs?t=633) (from 10:33) and [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), then read the [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), the [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research) and [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/). Afterwards, run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks.
 
 ### ASP.NET Core
 
@@ -29,7 +29,7 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 ### Blazor
 
-1. [ ] Compare current Blazor hosting and render modes and record a decision for the portfolio application ([Microsoft: Hosting Models](https://learn.microsoft.com/en-us/aspnet/core/blazor/hosting-models?view=aspnetcore-10.0), [Microsoft: Render Modes](https://learn.microsoft.com/en-us/aspnet/core/blazor/components/render-modes?view=aspnetcore-10.0), [Blazor University: Hosting Models](https://blazor-university.com/overview/blazor-hosting-models), [Blazor Deep Dive in .NET 10](https://www.youtube.com/watch?v=holzuW1o6cs))
+1. [ ] Compare current Blazor hosting and render modes and record a decision for your own project ([Microsoft: Hosting Models](https://learn.microsoft.com/en-us/aspnet/core/blazor/hosting-models?view=aspnetcore-10.0), [Microsoft: Render Modes](https://learn.microsoft.com/en-us/aspnet/core/blazor/components/render-modes?view=aspnetcore-10.0), [Blazor University: Hosting Models](https://blazor-university.com/overview/blazor-hosting-models), [Blazor Deep Dive in .NET 10](https://www.youtube.com/watch?v=holzuW1o6cs))
 2. [ ] Create a Blazor project and add the first feature page ([Creating a New Project](https://blazor-university.com/overview/creating-a-new-project), [Creating a Page](https://blazor-university.com/overview/creating-a-page))
 
 ## Tasks
@@ -38,14 +38,14 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 **Goal:** Use research evidence to choose and scope the next product feature.
 
-**Deliverable:** `docs/feature-research.md`, a Gemini feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
+**Deliverable:** `docs/feature-research.md`, an AI tool feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
 
 **Requirements:**
 
 - Use a source-grounded notebook with organized sources and explicit notebook instructions, plus two deep-research tools.
 - Verify at least five important claims against original sources.
 - Include one Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check.
-- Record which Gemini features were used, which were rejected, and why each selected interaction fit the learning goal.
+- Record which AI tool features were used, which were rejected, and why each selected interaction fit the learning goal.
 - If a named tool is unavailable, document the limitation and use an instructor-approved equivalent with the same evidence requirements.
 
 **Acceptance criteria:**
@@ -78,7 +78,7 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 ## Submission
 
-- `docs/feature-research.md`, Gemini feature-selection log, Study Mode comparison, notebook link or export, and the hosting decision.
+- `docs/feature-research.md`, AI tool feature-selection log, Study Mode comparison, notebook link or export, and the hosting decision.
 - API request examples covering routing and validation.
 - Screenshots of the Blazor pages at two viewport widths.
 - Link to the step commit.

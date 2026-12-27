@@ -1,6 +1,6 @@
 # Integrated Course Coverage Map
 
-This map assigns every outcome from the modular curriculum flows to one primary learner-facing course step. The evidence column identifies how learners demonstrate the outcome. Course steps may reinforce earlier outcomes while building the shared full-stack AI portfolio application.
+This map assigns every outcome from the modular curriculum flows to one primary learner-facing course step. The evidence column identifies how learners demonstrate the outcome. Course steps may reinforce earlier outcomes while building the full-stack AI project that each learner chooses and builds.
 
 ## General AI
 
@@ -12,7 +12,7 @@ Source: [General AI flow](flows/flow-ai-general.md)
 | `AI-02` | Explain how large language models generate responses | [Step 01](../course/step-01.md) | Short plain-language explanation of response generation and output limitations |
 | `AI-03` | Recognize hallucinations, verify important model outputs, and retain human accountability | [Step 01](../course/step-01.md) | Hallucination and verification table with sourced checks, corrections, and human decisions |
 | `AI-04` | Compare integrated browser assistants on source-grounded work | [Step 02](../course/step-02.md) | Controlled assistant comparison with a context record and source-located claim verdicts |
-| `AI-05` | Use Gemini features for learning and productivity | [Step 03](../course/step-03.md) | Feature selection log with rationale |
+| `AI-05` | Use AI tool features for learning and productivity | [Step 03](../course/step-03.md) | Feature selection log with rationale |
 | `AI-06` | Conduct and evaluate a guided Study Mode session | [Step 03](../course/step-03.md) | Guided versus direct-answer comparison |
 | `AI-07` | Build and verify a source-grounded notebook | [Step 03](../course/step-03.md) | Cited notebook and claim verification log |
 | `AI-08` | Compare deep-research tools and evidence quality | [Step 03](../course/step-03.md) | Two-tool research comparison report |
