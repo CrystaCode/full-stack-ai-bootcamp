@@ -1,6 +1,6 @@
 # Step 11: Agent Tools, Skills, and Coordination
 
-Turn the first product agent into an actor: agents call controlled tools, package reusable skills, coordinate as specialized teams, and expose auditable decision traces while the portfolio application stays in charge.
+Turn the first product agent into an actor: agents call controlled tools, package reusable skills, coordinate as specialized teams, and expose auditable decision traces while your own project stays in charge.
 
 ## Outcomes
 

@@ -1,6 +1,6 @@
 # Step 12: Production AI Applications
 
-Prepare the portfolio application for real operation by evaluating its AI opportunities, hardening and orchestrating its services, verifying its agent packages, and adding a validated generative interface.
+Prepare your own project for real operation by evaluating its AI opportunities, hardening and orchestrating its services, verifying its agent packages, and adding a validated generative interface.
 
 ## Outcomes
 

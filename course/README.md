@@ -1,10 +1,10 @@
 # CrystaCode Full-Stack AI Bootcamp
 
-This course blends AI literacy, frontend fundamentals, ASP.NET Core, Blazor, and .NET AI development into one progressive learning journey. Along the way, you'll build and improve one portfolio application as you learn.
+This course blends AI literacy, frontend fundamentals, ASP.NET Core, Blazor, and .NET AI development into one progressive learning journey. Along the way, you'll build and improve one project of your own as you learn.
 
 ## How the Course Works
 
-The course is organized into numbered steps, each with study items and hands-on tasks. Work through the study items, implement the tasks in your portfolio repository, and gather the required evidence before marking a step complete.
+The course is organized into numbered steps, each with study items and hands-on tasks. Work through the study items, implement the tasks in your project repository, and gather the required evidence before marking a step complete.
 
 - **Study items** build the knowledge you'll need for the milestone.
 - **Tasks** produce code, decisions, tests, or communication artifacts.

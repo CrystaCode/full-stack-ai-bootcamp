@@ -52,7 +52,7 @@ Create reusable context for reliable AI work while introducing application confi
 
 ### Task 2: Create the Configurable Component Shell
 
-**Goal:** Give the portfolio application reusable UI and backend boundaries.
+**Goal:** Give your own project reusable UI and backend boundaries.
 
 **Deliverable:** Configured application service, validated options, nested Blazor layout, and at least two reusable bound components.
 
