@@ -13,7 +13,7 @@ Create verified communication artifacts and a maintainable content-management sl
 
 ### General AI
 
-1. [ ] Use Gemini files, Canvas, and a reusable Skill to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://youtu.be/-_FizlRlfYs?t=713), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [a reusable Gemini Skill](https://support.google.com/gemini/answer/17094296?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+1. [ ] Use file uploads, a canvas or workspace, and a reusable skill in the AI tool of your choice (the links use Gemini as an example) to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://youtu.be/-_FizlRlfYs?t=713), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [a reusable Gemini Skill](https://support.google.com/gemini/answer/17094296?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 ### ASP.NET Core
 

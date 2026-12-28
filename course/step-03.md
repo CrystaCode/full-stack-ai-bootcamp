@@ -14,14 +14,14 @@ Use source-grounded AI research to define a better product feature, then introdu
 ### General AI
 
 1. [ ] Watch [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw). Afterwards, explore the text, file, image, model-selection, temporary-chat, canvas or workspace, Study Mode, and deep-research features available in the AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports.
-2. [ ] Watch [Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), then read the [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode) and [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices). Afterwards, conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check. Then compare it with direct-answer chat using the same learning goal and criteria.
+2. [ ] Watch [Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), then read the [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode) (ChatGPT) or the overview of [Gemini Guided Learning](https://blog.google/products-and-platforms/products/gemini/guided-learning-google-gemini/), and [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices). Afterwards, conduct a guided learning session, in any tool that offers one, with prior-knowledge questions, learner attempts, feedback, and a mastery check. Then compare it with direct-answer chat using the same learning goal and criteria.
 3. [ ] Watch [Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), then read the [Product Guide](https://support.google.com/gemininotebook/answer/16164461?hl=en). Afterwards, build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material.
-4. [ ] Watch [Gemini Deep Research](https://youtu.be/-_FizlRlfYs?t=633) (from 10:33) and [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), then read the [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), the [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research) and [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/). Afterwards, run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks.
+4. [ ] Watch [Gemini Deep Research](https://youtu.be/-_FizlRlfYs?t=633) (from 10:33) and [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), then read the [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), the [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research) and [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/). Afterwards, run the same question through any two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks.
 
 ### ASP.NET Core
 
 1. [ ] Design literal, parameterized, constrained, and grouped routes for a coherent API ([Book: Chapter 5](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-5), [Book: Chapter 6](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-6), [Minimal API Routing](https://www.youtube.com/watch?v=KZYvpNgGBZI))
-2. [ ] Apply model binding and validation, and design useful validation error responses ([Book: Chapter 7](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-7), [Validation @ 1:25:07](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=5107s), [Validation Documentation](https://docs.fluentvalidation.net/), [Microsoft: API error handling](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api?view=aspnetcore-10.0))
+2. [ ] Apply model binding and validation, and design useful validation error responses ([Book: Chapter 7](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-7), [Validation @ 1:25:07](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=5107s), [Validation Documentation](https://docs.fluentvalidation.net/), [Microsoft: API error handling](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api?view=aspnetcore-10.0), [Microsoft: Built-in validation](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/validation?view=aspnetcore-10.0))
 
 ### Frontend
 
@@ -38,13 +38,13 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 **Goal:** Use research evidence to choose and scope the next product feature.
 
-**Deliverable:** `docs/feature-research.md`, an AI tool feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
+**Deliverable:** `docs/feature-research.md`, an AI tool feature-selection log, a guided-versus-direct learning comparison, and a shareable notebook link or export.
 
 **Requirements:**
 
 - Use a source-grounded notebook with organized sources and explicit notebook instructions, plus two deep-research tools.
 - Verify at least five important claims against original sources.
-- Include one Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check.
+- Include one guided learning session with prior-knowledge questions, learner attempts, feedback, and a mastery check.
 - Record which AI tool features were used, which were rejected, and why each selected interaction fit the learning goal.
 - If a named tool is unavailable, document the limitation and use an instructor-approved equivalent with the same evidence requirements.
 
@@ -54,7 +54,7 @@ Use source-grounded AI research to define a better product feature, then introdu
 - [ ] The recommendation distinguishes evidence from inference.
 - [ ] The brief records at least one limitation or unresolved question.
 - [ ] The notebook exposes citations that resolve to its original sources.
-- [ ] The Study Mode comparison distinguishes guided learning from direct-answer behavior.
+- [ ] The guided-learning comparison distinguishes guided learning from direct-answer behavior.
 
 ### Task 2: Build a Navigable and Validated Product Shell
 
@@ -78,7 +78,7 @@ Use source-grounded AI research to define a better product feature, then introdu
 
 ## Submission
 
-- `docs/feature-research.md`, AI tool feature-selection log, Study Mode comparison, notebook link or export, and the hosting decision.
+- `docs/feature-research.md`, AI tool feature-selection log, guided-learning comparison, notebook link or export, and the hosting decision.
 - API request examples covering routing and validation.
 - Screenshots of the Blazor pages at two viewport widths.
 - Link to the step commit.

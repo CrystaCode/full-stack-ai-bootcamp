@@ -31,7 +31,7 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
 
 1. [ ] Identify Microsoft Extensions AI abstractions and implement a first AI-backed .NET feature that requests typed .NET objects through structured output and validates results before they change state ([Building AI Apps in .NET](https://www.youtube.com/watch?v=4B3ppx2U8bE), [Extensions AI overview](https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai), [Use `IChatClient`](https://learn.microsoft.com/en-us/dotnet/ai/ichatclient), [Build an AI chat app](https://learn.microsoft.com/en-us/dotnet/ai/quickstarts/build-chat-app), [Structured-output quickstart](https://learn.microsoft.com/en-us/dotnet/ai/quickstarts/structured-output))
 2. [ ] Add generative AI through provider-neutral services and configuration rather than provider-specific application logic ([Adding GenAI to .NET Apps](https://www.youtube.com/watch?v=sgrsopf-fzo))
-3. [ ] Stream model output with `IChatClient.CompleteStreamingAsync`, update the user interface incrementally without cross-thread render errors, and record what the chat feature needs from hosting and render modes ([Use `IChatClient`](https://learn.microsoft.com/en-us/dotnet/ai/ichatclient), [Build an AI chat app](https://learn.microsoft.com/en-us/dotnet/ai/quickstarts/build-chat-app))
+3. [ ] Stream model output with `IChatClient.GetStreamingResponseAsync`, update the user interface incrementally without cross-thread render errors, and record what the chat feature needs from hosting and render modes ([Use `IChatClient`](https://learn.microsoft.com/en-us/dotnet/ai/ichatclient), [Build an AI chat app](https://learn.microsoft.com/en-us/dotnet/ai/quickstarts/build-chat-app))
 4. [ ] (Optional) Run the first AI feature against a locally hosted model such as Ollama behind the same `IChatClient` abstraction and record behavioral, latency, and cost differences versus the cloud provider ([Microsoft Extensions AI overview](https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai), [Ollama](https://ollama.com/))
 
 ## Tasks
@@ -64,13 +64,14 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
 
 - Show field-level and summary validation without losing user input.
 - Track modified state through `EditContext`.
+- Protect unsaved work during navigation on the edit routes added in Step 07.
 - Add correlation or operation context to relevant logs.
 - Use Copilot for one bounded change and record prompts, accepted edits, rejected suggestions, and verification.
 
 **Acceptance criteria:**
 
 - [ ] Invalid data cannot be persisted.
-- [ ] Unsaved changes are visible before navigation.
+- [ ] Unsaved changes are visible, and navigation does not silently discard them.
 - [ ] Logs identify the request or operation without exposing secrets or sensitive form data.
 - [ ] The Copilot log shows human review and successful checks.
 
