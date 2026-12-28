@@ -11,6 +11,8 @@ The course is organized into numbered steps, each with study items and hands-on 
 - **Acceptance criteria** spell out objective checks for completion.
 - **Source outcomes** tie each step back to the curriculum design flows.
 
+From Step 02, add tests for the new behavior in each step and keep all tests passing. From Step 04, the CI workflow must pass before you merge.
+
 Stick with a single product domain for the whole course: a learning tool, research assistant, content workspace, or project assistant all work well. If you'd prefer something else, just get the instructor's approval first.
 
 Product interfaces, plans, regional availability, and fast-moving AI libraries can change. When a named product is unavailable, use an instructor-approved equivalent and document the substitution. For version-sensitive .NET AI work, treat the linked videos as conceptual demonstrations and verify APIs, package status, and examples against the linked current official documentation before implementation.
