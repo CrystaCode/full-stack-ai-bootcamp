@@ -30,6 +30,10 @@ Create reusable context for reliable AI work while introducing application confi
 1. [ ] Create application and nested feature layouts that separate shared navigation from page content ([Creating a Blazor Layout](https://blazor-university.com/layouts/creating-a-blazor-layout), [Nested Layouts](https://blazor-university.com/layouts/nested-layouts))
 2. [ ] Build reusable components and demonstrate one-way and two-way data binding ([Creating a Component](https://blazor-university.com/components/creating-a-component), [One-Way Binding](https://blazor-university.com/components/one-way-binding), [Two-Way Binding](https://blazor-university.com/components/two-way-binding))
 
+### Development Workflow
+
+1. [ ] Run the build and tests automatically for every pull request with a CI workflow ([Building and testing .NET with GitHub Actions](https://docs.github.com/en/actions/tutorials/build-and-test-code/net))
+
 ## Tasks
 
 ### Task 1: Build and Evaluate a Prompt Tool
@@ -61,6 +65,7 @@ Create reusable context for reliable AI work while introducing application confi
 - Place product logic behind an injected interface.
 - Bind configuration to a typed options class and fail clearly when required values are absent.
 - Add shared and feature layouts.
+- Add a GitHub Actions workflow that builds the solution and runs the tests on every pull request.
 - Add a focused transition or animation with a reduced-motion fallback.
 
 **Acceptance criteria:**
@@ -68,6 +73,7 @@ Create reusable context for reliable AI work while introducing application confi
 - [ ] Service registration uses an intentional lifetime documented in `docs/architecture.md`.
 - [ ] Development and production configuration can differ without code changes.
 - [ ] Components receive data through parameters or binding rather than global mutable state.
+- [ ] The CI workflow passes on the step pull request and fails when a test fails.
 - [ ] Keyboard focus and reduced-motion behavior remain usable.
 
 ## Submission

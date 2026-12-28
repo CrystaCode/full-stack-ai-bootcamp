@@ -138,6 +138,7 @@ These outcomes receive primary coverage earlier and are deliberately re-evaluate
   - Step 09: optional spec-driven development item (extends `AI-17` method); optional git-worktree item for parallel agent sessions (supports `AI-17`).
   - Step 10: optional AI-as-code-reviewer item (extends `AI-16` method); optional combined coding-model and CLI-agent comparison item (extends `AI-19` method).
   - Step 10: optional coding-agent skills and hooks item (extends `AI-18` method).
+  - Steps 01, 02, and 04: development-workflow items (Git and pull requests, debugging, first tests, CI) added early so that later tasks can rely on them; Step 10 remains the primary step for `API-19`.
   - Steps 08 and 09 intentionally carry nine study items (above the 4-8 preference) to absorb these supporting items without new outcome IDs.
 
 ## Coverage Summary

@@ -26,6 +26,11 @@ Establish a shared understanding of generative AI while creating the first backe
 
 1. [ ] Demonstrate HTML document structure, semantic elements, headings, links, lists, forms, and accessible content organization ([HTML Tutorial](https://www.w3schools.com/html/default.asp))
 
+### Development Workflow
+
+1. [ ] Work on a branch, make small commits with clear messages, open a pull request, review its diff, and merge it ([GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow), [Pro Git](https://git-scm.com/book/en/v2))
+2. [ ] Debug a running C# application with breakpoints, stepping, and variable inspection ([VS Code: Debugging C#](https://code.visualstudio.com/docs/csharp/debugging), [Visual Studio debugger tour](https://learn.microsoft.com/en-us/visualstudio/debugger/debugger-feature-tour?view=visualstudio))
+
 ## Tasks
 
 ### Task 1: Create an AI Foundations Pack
@@ -61,6 +66,7 @@ Establish a shared understanding of generative AI while creating the first backe
 - Add an endpoint that returns the product name, purpose, and current version as JSON.
 - Add a semantic HTML page with header, navigation, main content, feature list, and footer.
 - Add run instructions to the project README.
+- Build the work on a branch and merge it through a pull request.
 
 **Acceptance criteria:**
 
@@ -68,6 +74,7 @@ Establish a shared understanding of generative AI while creating the first backe
 - [ ] The information endpoint returns valid JSON.
 - [ ] The HTML uses semantic elements and has a logical heading order.
 - [ ] Another learner can follow the README to run the application.
+- [ ] The pull request shows the reviewed commits for this step.
 
 ## Submission
 

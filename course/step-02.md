@@ -20,6 +20,7 @@ Apply deliberate prompting and source verification while learning how requests m
 
 1. [ ] Trace a request through the middleware pipeline and explain why middleware order changes behavior ([Book: Chapter 4](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-4), [Microsoft: Middleware](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-10.0))
 2. [ ] Create JSON endpoints with route handlers, status codes, and typed results using Minimal APIs ([Book: Chapter 5](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-5), [Minimal APIs @ 36:12](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=2172s), [Minimal API responses and `TypedResults`](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/responses?view=aspnetcore-10.0))
+3. [ ] Write unit tests with xUnit and integration tests for HTTP endpoints, and run them with `dotnet test` ([Unit testing C# with xUnit](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-with-xunit), [ASP.NET Core integration tests](https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-10.0))
 
 ### Frontend
 
@@ -65,6 +66,7 @@ Apply deliberate prompting and source verification while learning how requests m
 - Add list, details, and create endpoints for the selected resource.
 - Return appropriate success and error status codes.
 - Record method, path, status code, and elapsed time in the middleware.
+- Add integration tests for one successful request and one missing-resource request.
 - Before coding the middleware, use the verified trace from Task 1 to predict its before-and-after log order, then compare that prediction with the actual output for one request.
 - Add a stylesheet that demonstrates selectors, spacing, typography, borders, and box sizing.
 
@@ -72,6 +74,7 @@ Apply deliberate prompting and source verification while learning how requests m
 
 - [ ] Middleware produces one trace per request, and the observed before-and-after order is compared with the source-grounded prediction in `docs/prompt-lab.md`.
 - [ ] Endpoints return valid JSON and distinguish missing resources from successful responses.
+- [ ] `dotnet test` passes from a clean checkout.
 - [ ] The page remains readable without inline styles.
 - [ ] Browser developer tools show the expected content-box or border-box calculations.
 
