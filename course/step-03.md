@@ -21,7 +21,7 @@ Use source-grounded AI research to define a better product feature, then introdu
 ### ASP.NET Core
 
 1. [ ] Design literal, parameterized, constrained, and grouped routes for a coherent API ([Book: Chapter 5](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-5), [Book: Chapter 6](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-6), [Minimal API Routing](https://www.youtube.com/watch?v=KZYvpNgGBZI))
-2. [ ] Apply model binding and validation, and design useful validation error responses ([Book: Chapter 7](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-7), [Validation @ 1:25:07](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=5107s), [Validation Documentation](https://docs.fluentvalidation.net/), [Microsoft: API error handling](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api?view=aspnetcore-10.0))
+2. [ ] Apply model binding and validation, and design useful validation error responses ([Book: Chapter 7](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-7), [Validation @ 1:25:07](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=5107s), [Validation Documentation](https://docs.fluentvalidation.net/), [Microsoft: API error handling](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api?view=aspnetcore-10.0), [Microsoft: Built-in validation](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/validation?view=aspnetcore-10.0))
 
 ### Frontend
 

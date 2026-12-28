@@ -15,6 +15,10 @@ Stick with a single product domain for the whole course: a learning tool, resear
 
 Product interfaces, plans, regional availability, and fast-moving AI libraries can change. When a named product is unavailable, use an instructor-approved equivalent and document the substitution. For version-sensitive .NET AI work, treat the linked videos as conceptual demonstrations and verify APIs, package status, and examples against the linked current official documentation before implementation.
 
+**.NET version.** The course targets .NET 10, the current long-term support (LTS) release, and its documentation links point to version 10.0. .NET 11 (released November 2026) is a standard-term support release with the same end-of-support date. If you use it, record that choice and read its breaking changes first.
+
+**Book.** *ASP.NET Core in Action, Third Edition* was written for .NET 7. Use it for concepts, and follow the current Microsoft documentation where the two differ.
+
 ## Course Steps
 
 1. [Step 01: Foundations](step-01.md)
