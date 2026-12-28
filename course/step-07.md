@@ -56,14 +56,14 @@ Protect product capabilities, create reusable routed UI, and generate a reviewed
 - Protect at least one write operation and one role or policy-specific operation.
 - Handle unauthorized and forbidden results distinctly.
 - Use the generic component for at least two data types or views.
-- Add details and edit routes and protect unsaved work during navigation.
+- Add list, details, and edit routes with route parameters.
 
 **Acceptance criteria:**
 
 - [ ] Anonymous, authenticated, and insufficiently authorized requests behave differently.
 - [ ] Direct URLs with valid and invalid parameters are handled safely.
 - [ ] The generic component contains no product-specific type dependency.
-- [ ] Navigation behavior is keyboard accessible and does not silently discard edits.
+- [ ] Navigation between the list, details, and edit pages is keyboard accessible.
 
 ## Submission
 

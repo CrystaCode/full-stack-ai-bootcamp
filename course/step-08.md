@@ -64,13 +64,14 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
 
 - Show field-level and summary validation without losing user input.
 - Track modified state through `EditContext`.
+- Protect unsaved work during navigation on the edit routes added in Step 07.
 - Add correlation or operation context to relevant logs.
 - Use Copilot for one bounded change and record prompts, accepted edits, rejected suggestions, and verification.
 
 **Acceptance criteria:**
 
 - [ ] Invalid data cannot be persisted.
-- [ ] Unsaved changes are visible before navigation.
+- [ ] Unsaved changes are visible, and navigation does not silently discard them.
 - [ ] Logs identify the request or operation without exposing secrets or sensitive form data.
 - [ ] The Copilot log shows human review and successful checks.
 
