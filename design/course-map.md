@@ -13,7 +13,7 @@ Source: [General AI flow](flows/flow-ai-general.md)
 | `AI-03` | Recognize hallucinations, verify important model outputs, and retain human accountability | [Step 01](../course/step-01.md) | Hallucination and verification table with sourced checks, corrections, and human decisions |
 | `AI-04` | Compare integrated browser assistants on source-grounded work | [Step 02](../course/step-02.md) | Controlled assistant comparison with a context record and source-located claim verdicts |
 | `AI-05` | Use AI tool features for learning and productivity | [Step 03](../course/step-03.md) | Feature selection log with rationale |
-| `AI-06` | Conduct and evaluate a guided Study Mode session | [Step 03](../course/step-03.md) | Guided versus direct-answer comparison |
+| `AI-06` | Conduct and evaluate a guided learning session | [Step 03](../course/step-03.md) | Guided versus direct-answer comparison |
 | `AI-07` | Build and verify a source-grounded notebook | [Step 03](../course/step-03.md) | Cited notebook and claim verification log |
 | `AI-08` | Compare deep-research tools and evidence quality | [Step 03](../course/step-03.md) | Two-tool research comparison report |
 | `AI-09` | Apply and evaluate prompt-engineering principles | [Step 02](../course/step-02.md) | Three-version source-to-implementation prompt with linked-reading tests and rubric scores |
@@ -137,6 +137,7 @@ These outcomes receive primary coverage earlier and are deliberately re-evaluate
   - Step 12: new token usage and cost-budgeting item (overlaps `DOTNET-AI-09`, `AI-20`); new production-operations item covering response caching, guardrails and moderation, and Azure AI Foundry evaluation (reinforces `AI-20`).
   - Step 09: optional spec-driven development item (extends `AI-17` method); optional git-worktree item for parallel agent sessions (supports `AI-17`).
   - Step 10: optional AI-as-code-reviewer item (extends `AI-16` method); optional combined coding-model and CLI-agent comparison item (extends `AI-19` method).
+  - Step 10: optional coding-agent skills and hooks item (extends `AI-18` method).
   - Steps 08 and 09 intentionally carry nine study items (above the 4-8 preference) to absorb these supporting items without new outcome IDs.
 
 ## Coverage Summary
